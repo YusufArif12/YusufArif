@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yusuf Arif - Personal Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+  <!-- Header -->
+  <header class="bg-blue-600 text-white p-8 text-center">
+    <h1 class="text-4xl font-bold">Yusuf Arif</h1>
+    <p class="text-lg mt-2">Mahasiswa Teknik Tenaga Listrik | Atlet | Leader</p>
+  </header>
+
+  <!-- About -->
+  <section class="max-w-5xl mx-auto p-6">
+    <h2 class="text-2xl font-semibold mb-3">Tentang Saya</h2>
+    <p class="leading-relaxed">
+      Saya adalah mahasiswa S1 Teknik Tenaga Listrik di Institut Teknologi PLN yang memiliki disiplin tinggi,
+      tanggung jawab, dan komitmen untuk terus berkembang. Saya memiliki pengalaman organisasi yang kuat,
+      dimulai dari Anggota OSIS hingga dipercaya sebagai Wakil Ketua OSIS, serta menjabat sebagai Ketua Paskibra.
+      Selain itu, saya merupakan anggota Paskibraka Kabupaten Tabalong (Pasukan 8 Penggerek Bendera)
+      yang terbiasa bekerja di bawah tekanan dengan ketelitian dan ketangguhan.
+      
+      Saya juga aktif sebagai atlet sepak bola yang menjunjung tinggi sportivitas, kerja keras,
+      dan semangat kompetitif. Saya berkomitmen untuk terus berkembang dan memberikan kontribusi terbaik
+      dalam setiap kesempatan.
+    </p>
+  </section>
+
+  <!-- Education -->
+  <section class="bg-white max-w-5xl mx-auto p-6 rounded-2xl shadow mb-6">
+    <h2 class="text-2xl font-semibold mb-3">Pendidikan</h2>
+    <ul class="space-y-3">
+      <li>
+        <strong>Institut Teknologi PLN</strong><br>
+        S1 Teknik Tenaga Listrik (Semester 2)
+      </li>
+      <li>
+        <strong>SMAN 1 Kelua</strong><br>
+        Sekolah Menengah Atas
+      </li>
+    </ul>
+  </section>
+
+  <!-- Experience -->
+  <section class="max-w-5xl mx-auto p-6">
+    <h2 class="text-2xl font-semibold mb-3">Pengalaman Organisasi</h2>
+    <ul class="list-disc pl-5 space-y-2">
+      <li>Anggota OSIS SMAN 1 Kelua</li>
+      <li>Wakil Ketua OSIS SMAN 1 Kelua</li>
+      <li>Ketua Paskibra Sekolah</li>
+      <li>Anggota Paskibraka Kabupaten Tabalong (Pasukan 8)</li>
+      <li>Anggota Ambalan Pramuka</li>
+    </ul>
+  </section>
+
+  <!-- Achievements -->
+  <section class="bg-white max-w-5xl mx-auto p-6 rounded-2xl shadow mb-6">
+    <h2 class="text-2xl font-semibold mb-3">Prestasi</h2>
+    <ul class="list-disc pl-5 space-y-2">
+      <li>Paskibraka Kabupaten Tabalong Tahun 2023</li>
+      <li>Atlet Sepak Bola Kabupaten Tabalong</li>
+    </ul>
+  </section>
+
+  <!-- Skills -->
+  <section class="max-w-5xl mx-auto p-6">
+    <h2 class="text-2xl font-semibold mb-3">Keahlian</h2>
+    <div class="grid grid-cols-2 gap-4">
+      <div class="bg-white p-4 rounded-xl shadow">Kepemimpinan</div>
+      <div class="bg-white p-4 rounded-xl shadow">Kerja Sama Tim</div>
+      <div class="bg-white p-4 rounded-xl shadow">Manajemen Waktu</div>
+      <div class="bg-white p-4 rounded-xl shadow">Komunikasi</div>
+      <div class="bg-white p-4 rounded-xl shadow">Disiplin Tinggi</div>
+      <div class="bg-white p-4 rounded-xl shadow">Mental Tangguh</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="bg-blue-600 text-white max-w-5xl mx-auto p-6 rounded-2xl mt-6 mb-6">
+    <h2 class="text-2xl font-semibold mb-3">Kontak</h2>
+    <p>No HP: +62 822 5591 1808</p>
+    <p>Email: arifyusuf19@gmail.com</p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/yusuf-arif-754b05382" class="underline">linkedin.com/in/yusuf-arif</a></p>
+    <p>Alamat: Cengkareng, Jakarta Barat</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 text-white text-center p-4">
+    <p>© 2026 Yusuf Arif | Personal Website</p>
+  </footer>
+
+</body>
+</html>
